@@ -144,9 +144,14 @@ h4{color:#000}
 </section>
 
 <section id="reposteria" class="wrap">
-  <h2>Repostería y Pasabocas</h2>
+  <h2>Repostería para Mesa de Dulces</h2>
   <div id="galRepo" class="gallery sm"></div>
-  <div id="gridRepo" class="grid"></div>
+  <h3>🧁 Cupcakes personalizados</h3>
+  <div class="gallery sm">
+    <div class="crop sq"><img src="img/cupcakes-mama.jpg" alt="Cupcakes en fondant para el Día de la Madre con mariposa, girasoles y rosas rosadas" loading="lazy"></div>
+    <div class="crop sq"><img src="img/cupcakes-bride.jpg" alt="Cupcakes en fondant para despedida de soltera con Team Bride, Mr &amp; Mrs y vestido de novia" loading="lazy"></div>
+    <div class="crop sq"><img src="img/cupcakes-capitan.jpg" alt="Cupcakes en fondant de Capitán América para el primer mes de Antonio" loading="lazy"></div>
+  </div>
   <div class="cta"><a class="btn big cot" target="_blank" rel="noopener">💬 Cotizar / Consultar repostería</a></div>
 </section>
 
@@ -234,7 +239,6 @@ const repo = [["🧁","Cupcakes buttercream"],["🧁","Cupcakes fondant"],["🍭
 
 // Catálogo SIN precios: solo botón de cotizar
 const cards = l => l.map(([i,n]) => `<div class="card"><div class="ico">${i}</div><h4>${n}</h4></div>`).join("");
-$("#gridRepo").innerHTML = cards(repo);
 
 // Galería: coloca torta-1.jpg ... torta-10.jpg en assets/img/tortas/
 $("#gallery").innerHTML = [1,2,3,4,5,6,7,8,9,10].map(n =>
