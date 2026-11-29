@@ -137,7 +137,6 @@ h3{color:#fff;text-shadow:0 2px 0 #c01b6a;margin-top:1.6rem}
 <section id="tortas" class="wrap">
   <h2>Tortas Personalizadas</h2>
   <p class="note">🎨 Cada diseño es personalizado: cuéntanos tu idea y la hacemos realidad.</p>
-  <div id="gridTortas" class="grid"></div>
   <div class="cta"><a class="btn big cot" target="_blank" rel="noopener">💬 Cotizar / Consultar mi torta</a></div>
   <h3>📸 Nuestras tortas</h3>
   <div id="gallery" class="gallery"></div>
@@ -222,7 +221,7 @@ window.CONFIG = {
   WOMPI_LINK_RECETARIO: "https://checkout.wompi.co/l/nnSxPn",
   // Enlace de pago directo de los bolis (alternativa al carrito)
   WOMPI_LINK_BOLIS: "https://checkout.wompi.co/l/xUejjb",
-  COTIZAR_URL: "https://www.instagram.com/pasteleriadulcemaria?fqnt=NDZ4czl4NmhrNXNt",
+  COTIZAR_URL: "https://wa.me/message/25VMTSFUKEXQB1",
   WOMPI_API: "https://production.wompi.co/v1" // para pruebas: https://sandbox.wompi.co/v1
 };
 
@@ -230,12 +229,10 @@ const C = window.CONFIG;
 const fmt = n => "$" + n.toLocaleString("es-CO") + " COP";
 const $ = s => document.querySelector(s);
 
-const tortas = [["🎂","Torta 1 libra"],["🎂","Torta 12 onzas"],["🍰","Torta media libra"],["🍰","Torta un cuarto"],["🧁","Minicake"],["✨","Tortas en fondant"]];
 const repo = [["🧁","Cupcakes buttercream"],["🧁","Cupcakes fondant"],["🍭","Cake pops"],["🍫","Mini brownie"],["🧁","Minicupcakes"],["🍪","Galletas fondant"],["🍫","Paleta brownie fondant"],["🍩","Mini donas"],["🥃","Mini postres shots"]];
 
 // Catálogo SIN precios: solo botón de cotizar
 const cards = l => l.map(([i,n]) => `<div class="card"><div class="ico">${i}</div><h4>${n}</h4></div>`).join("");
-$("#gridTortas").innerHTML = cards(tortas);
 $("#gridRepo").innerHTML = cards(repo);
 
 // Galería: coloca torta-1.jpg ... torta-10.jpg en assets/img/tortas/
